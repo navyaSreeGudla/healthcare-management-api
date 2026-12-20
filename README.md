@@ -63,7 +63,7 @@ DB_HOST=localhost
 DB_PORT=5432
 ```
 
-Use your own PostgreSQL credentials. Never commit your `.env` file.
+Use your own PostgreSQL credentials.
 
 ### 5. Apply migrations
 
@@ -120,5 +120,5 @@ The project includes tests for patient, doctor, and patient-doctor mapping APIs,
 
 - Passwords are stored using Django's password hashing.
 - JWT authentication protects API endpoints.
-- Patients can only access their own patient records.
+- Users can only access their own patient records.
 - Environment variables are used for database credentials.
