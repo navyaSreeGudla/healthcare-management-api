@@ -12,17 +12,17 @@ class PatientAPITests(APITestCase):
 
     def setUp(self):
         self.user = User.objects.create_user(
-            email="patienttest@example.com",
+            email="patienttest@gmail.com",
             name="Test User",
-            password="TestPassword123"
+            password="TestPassword890"
         )
 
         self.client.force_authenticate(user=self.user)
 
         self.patient_data = {
-            "name": "Rahul Sharma",
-            "age": 25,
-            "gender": "Male",
+            "name": "Sasha",
+            "age": 21,
+            "gender": "female",
             "address": "Bengaluru"
         }
 
