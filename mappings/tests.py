@@ -14,21 +14,21 @@ class MappingAPITests(APITestCase):
 
     def setUp(self):
         self.user = User.objects.create_user(
-            email="owner@example.com",
+            email="owner@gmail.com",
             name="Owner",
             password="TestPassword123"
         )
 
         self.other_user = User.objects.create_user(
-            email="other@example.com",
+            email="other@gmail.com",
             name="Other User",
             password="TestPassword123"
         )
 
         self.patient = Patient.objects.create(
-            name="Rahul Sharma",
-            age=25,
-            gender="Male",
+            name="Sasha",
+            age=21,
+            gender="Female",
             address="Bengaluru",
             created_by=self.user
         )
@@ -44,7 +44,7 @@ class MappingAPITests(APITestCase):
         self.doctor = Doctor.objects.create(
             name="Dr. Ananya",
             specialization="Cardiology",
-            email="ananya_test@example.com",
+            email="ananya_test@gmail.com",
             phone="9876543210"
         )
 
